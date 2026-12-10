@@ -1,0 +1,65 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// uts-broadway-innovation-podium runtime actuation. Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/uts-broadway-innovation-podium",
+        domain: "made_world",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "rest",
+        epoch_year: clamp(epoch_year, 2013.0, 2026.0),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(speed_ms: f64, time_s: f64, load_01: f64) {
+    let two_pi = 6.283185307179586;
+    let pulse = 0.5 + 0.5 * math.sin(two_pi * 0.3 * time_s);
+    return {
+        mechanism_pulse: pulse,
+        morph_primary: clamp(load_01, 0.0, 1.0),
+        clip_motion: clamp(speed_ms, 0.0, 12.0)
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let near_gate = if distance_m < 18.0 { 1.0 } else { 0.0 };
+    return {
+        trigger_id: trigger_id,
+        proximity: near_gate,
+        named_triggers: "trigger_portal_enter_foyer trigger_story_capsule_anchor trigger_dusk_architectural_lighting trigger_steward_charter_inspect trigger_lecture_atrium_enter",
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, daylight_01: f64) {
+    return {
+        macro_id: macro_id,
+        lamp_emissive: 1.0 - clamp(daylight_01, 0.0, 1.0),
+        epoch_blend: clamp(daylight_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(load_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/uts-broadway-innovation-podium",
+        asset_class: "prop_structure",
+        load_01: clamp(load_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "uts-broadway-innovation-podium grounded at y=0; triggers trigger_portal_enter_foyer trigger_story_capsule_anchor trigger_dusk_architectural_lighting trigger_steward_charter_inspect trigger_lecture_atrium_enter"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2013.0);
+let sample_tick = on_tick(0.0, 1.0, 0.2);
+let sample_trigger = on_trigger(1.0, 8.0);
+let sample_macro = on_macro(1.0, 0.4);
+let sample_summary = summarize_observation(0.3, 4.0);

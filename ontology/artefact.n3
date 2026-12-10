@@ -1,0 +1,90 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix made: <urn:qualia:made:> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium> a made:Artefact ;
+    dct:title "UTS Broadway innovation podium (OSM Surveyed)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:source "OpenStreetMap 0.6 Vector Survey (c) OpenStreetMap contributors (ODbL-1.0)" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    made:lengthM "367.500"^^xsd:decimal ;
+    made:widthM "367.500"^^xsd:decimal ;
+    made:heightM "68.280"^^xsd:decimal ;
+    made:curbMassKg "25000.0"^^xsd:decimal ;
+    made:openedYear 1995 ;
+    charter:activeReading "REQ-CIVICS-001 surveyed OpenStreetMap Australian precinct (uts-broadway-innovation-podium, ODbL-1.0)." ;
+    made:hasComponent "foundation_plinth" ;
+    made:hasComponent "precinct_ground_zone_0" ;
+    made:hasComponent "precinct_ground_zone_1" ;
+    made:hasComponent "precinct_ground_zone_2" ;
+    made:hasComponent "surveyed_carriageway_0" ;
+    made:hasComponent "surveyed_carriageway_1" ;
+    made:hasComponent "surveyed_carriageway_2" ;
+    made:hasComponent "surveyed_carriageway_3" ;
+    made:hasComponent "surveyed_carriageway_4" ;
+    made:hasComponent "surveyed_carriageway_5" ;
+    made:hasComponent "surveyed_carriageway_6" ;
+    made:hasComponent "surveyed_carriageway_7" ;
+    made:hasComponent "surveyed_carriageway_8" ;
+    made:hasComponent "surveyed_carriageway_9" ;
+    made:hasComponent "surveyed_carriageway_10" ;
+    made:hasComponent "surveyed_carriageway_11" ;
+    made:hasPort <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-entry-threshold> ;
+    poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-stocking-aref> .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-entry-threshold> a made:WalkInPortal .
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-planting-aref> a poiesis:PlantingSocket .
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-stocking-aref> a poiesis:StockingSocket .
+
+@prefix charter: <https://qualia.poiesis.org/charter/> .
+@prefix spc: <https://ecopunk.org/ontology/permissive-commons#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+
+# UTS Broadway innovation podium (OSM Surveyed) — 4-profile Custodianship Charter
+# REQ-CIVICS-001: "civic" names a public institution of government.
+# "civics" names people-led practice. A model may depict either; the active
+# profile says which one applies. No profile places one person above another.
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium> a charter:CustodialArtefact ;
+    dct:title "UTS Broadway innovation podium (OSM Surveyed)" ;
+    charter:hasProfile <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-natural-person> ,
+        <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-community-steward> ,
+        <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-public-institution> ,
+        <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-permissive-commons> ;
+    charter:requirement <https://qualia.poiesis.org/req/REQ-CIVICS-001> ;
+    charter:epochValidFrom 2013 ;
+    charter:epochValidTo 2026 .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-natural-person> a charter:CustodianshipProfile ;
+    charter:profileIndex 1 ;
+    charter:holderClass charter:NaturalPerson ;
+    charter:protects charter:HumanDignity, charter:HumanAgency, charter:MoralRights, charter:Selfhood ;
+    charter:legalBasis "UDHR Article 27(2); ICESCR Article 15(1)(c)" ;
+    charter:note "Natural persons keep moral rights. This profile does not mint a personal identifier." .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-community-steward> a charter:CustodianshipProfile ;
+    charter:profileIndex 2 ;
+    charter:holderClass charter:CommunitySteward ;
+    charter:protects charter:Custodianship, spc:PermissiveCommons ;
+    charter:note "Showground trusts, campus communities, and local associations may steward this model." .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-public-institution> a charter:CustodianshipProfile ;
+    charter:profileIndex 3 ;
+    charter:holderClass charter:PublicInstitution ;
+    charter:civicVersusCivics "REQ-CIVICS-001" ;
+    charter:note "Government civic buildings stay distinct from people-led civics. Name the active reading in the story capsule." .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#profile-permissive-commons> a charter:CustodianshipProfile ;
+    charter:profileIndex 4 ;
+    charter:holderClass spc:PermissiveCommons ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    charter:note "Public reuse under the Permissive Commons and CC BY-NC-ND 4.0. No residential coordinates." .
+
+# DOM-AX-1: manufactured models expose sockets. They do not bake organisms.
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium> poiesis:hasPlantingSocket <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-planting-aref> ;
+    poiesis:hasStockingSocket <https://qualia.poiesis.org/entities/uts-broadway-innovation-podium#socket-stocking-aref> .
+

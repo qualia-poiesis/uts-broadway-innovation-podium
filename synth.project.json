@@ -1,0 +1,14 @@
+{
+  "schema": "synth.project/v2",
+  "name": "uts-broadway-innovation-podium",
+  "domain": "made_world",
+  "fiction": false,
+  "entity_iri": "https://qualia.poiesis.org/entities/uts-broadway-innovation-podium",
+  "entry_source": "source/uts-broadway-innovation-podium.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0",
+  "geospatial_source_license": "ODbL-1.0 (OpenStreetMap contributors)",
+  "quality_profile": "production16",
+  "work_packet": "TW-08"
+}

@@ -1,0 +1,16 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium> a poiesis:EngineeredArtefactTwin ;
+    dct:title "UTS Broadway innovation podium (OSM Surveyed)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:source "OpenStreetMap 0.6 Vector Survey (c) OpenStreetMap contributors (ODbL-1.0)" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:stratumL0 "plinth_contact_and_footing_strata_m64" ;
+    qualia:stratumL1 "skl2_door_louvre_flag_joint_tree" ;
+    qualia:stratumL2 "night_window_glow_and_louvre_mrp1" ;
+    qualia:stratumL3 "stone_metal_glass_and_timber_bsdf" ;
+    qualia:stratumL4 "public_foyer_hygiene_and_access" ;
+    qualia:stratumL5 "custodianship_and_aref_socket_graph" ;
+    qualia:stratumL6QuantumPhysics "principled_bsdf_photonic_pbr_and_architectural_emf_coupling" .
