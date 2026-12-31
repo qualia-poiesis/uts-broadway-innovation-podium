@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 369024,
-    "path": "\\\\?\\C:\\github\\poiesis\\uts-broadway-innovation-podium\\dist\\uts-broadway-innovation-podium.10d",
+    "path": "\\/?/<workspace>/poiesis/uts-broadway-innovation-podium/dist/uts-broadway-innovation-podium.10d",
     "sha256": "7109b7e3764ddd8a2c87f01b7aea38ff1af1b5d6e98d9f78ba77809cbba9c533"
   },
   "textures": {
