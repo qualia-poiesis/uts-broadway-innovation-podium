@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      68.27999877929688,
-      183.75
+      187.40870666503906,
+      72.41124725341797,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -3.7512500286102295,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 739.677490234375,
+    "camera_distance": 755.6595458984375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      34.13999938964844,
+      34.32999801635742,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 739.677490234375,
+    "requested_camera_distance": 755.6595458984375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 22032,
-    "vertex_count": 11240,
+    "triangle_count": 74208,
+    "vertex_count": 37328,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 369024,
-    "path": "\\/?/<workspace>/poiesis/uts-broadway-innovation-podium/dist/uts-broadway-innovation-podium.10d",
-    "sha256": "7109b7e3764ddd8a2c87f01b7aea38ff1af1b5d6e98d9f78ba77809cbba9c533"
+    "bytes": 1059776,
+    "path": "\\\\?\\C:\\github\\poiesis\\uts-broadway-innovation-podium\\dist\\uts-broadway-innovation-podium.10d",
+    "sha256": "561f004241034de0f5bbebf0f2a714a4731083a7412a9a0fcbcaf723f3952d3d"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/uts-broadway-innovation-podium.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\uts-broadway-innovation-podium\\dist\\uts-broadway-innovation-podium.hmc",
+    "hmc_sha256": "aab0416e18427eae082de3656ac1b90a6c77d8ba44ffa0d5db661f299bf92de5",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 252791,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 692745,
+      "camera_distance_applied": 755.6595458984375,
+      "camera_distance_requested": 755.6595458984375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.32999801635742,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "239f300f8a750fd573475706a3a5582cc50dd29cb677dc80be301f4ba81618bc",
-      "width": 2048
+      "height": 768,
+      "sha256": "e742628d1ea6751bfb0924c46d57bf97bb438b8cbac146fe21c97d0f2af47b89",
+      "width": 768
     },
     {
-      "bytes": 195055,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 682590,
+      "camera_distance_applied": 755.6595458984375,
+      "camera_distance_requested": 755.6595458984375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.32999801635742,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "39cf9b6fd8c8971b3a7052835b780356d7a3d16712fb6cc17b9a69855f7586c3",
-      "width": 2048
+      "height": 768,
+      "sha256": "7bf201e14f8ec1a185e6f58f6bbd7768c22d013c036f13b63d5d061b11cb9219",
+      "width": 768
     },
     {
-      "bytes": 184037,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 682201,
+      "camera_distance_applied": 755.6595458984375,
+      "camera_distance_requested": 755.6595458984375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        34.32999801635742,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "9d15dc155fd8ef26110be12d84a62112829b90b09343e9c8c298aee7689f3c28",
-      "width": 2048
+      "height": 768,
+      "sha256": "bbd9e9e6db414be6ff2104f444628288de3990f7532e6b0acd4d571d2a3500e6",
+      "width": 768
     }
   ]
 }
