@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1059776,
-    "path": "\\\\?\\C:\\github\\poiesis\\uts-broadway-innovation-podium\\dist\\uts-broadway-innovation-podium.10d",
+    "path": "uts-broadway-innovation-podium/dist/uts-broadway-innovation-podium.10d",
     "sha256": "561f004241034de0f5bbebf0f2a714a4731083a7412a9a0fcbcaf723f3952d3d"
   },
   "textures": {
     "asset_key": "outputs/uts-broadway-innovation-podium.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\uts-broadway-innovation-podium\\dist\\uts-broadway-innovation-podium.hmc",
+    "hmc_path": "uts-broadway-innovation-podium/dist/uts-broadway-innovation-podium.hmc",
     "hmc_sha256": "aab0416e18427eae082de3656ac1b90a6c77d8ba44ffa0d5db661f299bf92de5",
     "requested": 0,
     "resident": 0
